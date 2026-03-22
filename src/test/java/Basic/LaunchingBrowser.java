@@ -15,4 +15,16 @@ public class LaunchingBrowser {
 		System.out.println("Five");
 		System.out.println("Six");
 	}
+	
+	
+	public void Getsystem() {
+		System.out.println("Four");
+		System.out.println("Five");
+		System.out.println("Six");
+	}
+	public void Getconfig() {
+		System.out.println("Four");
+		System.out.println("Five");
+		System.out.println("Six");
+	}
 }
